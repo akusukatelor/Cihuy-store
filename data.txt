@@ -1,0 +1,16 @@
+
+1. brodo - 55 jumlah: 1
+1. brodo - 55 jumlah: 1
+2. erigo - 75 jumlah: 2
+1. brodo - 55 jumlah: 1
+2. erigo - 75 jumlah: 2
+3. eiger - 100 jumlah: 3
+1. brodo - 55 jumlah: 1
+2. erigo - 75 jumlah: 2
+3. eiger - 100 jumlah: 3
+1. brodo - 55 jumlah: 10
+1. aga - 55 jumlah: 2
+1. bro - 4 jumlah: 2
+1. asa - 2 jumlah: 1
+1.  - 0 jumlah: 2
+1. brodo - 55 jumlah: 2

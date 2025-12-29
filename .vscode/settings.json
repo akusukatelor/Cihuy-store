@@ -1,0 +1,10 @@
+{
+    "files.associations": {
+        "ostream": "cpp",
+        "initializer_list": "cpp",
+        "iostream": "cpp",
+        "new": "cpp",
+        "fstream": "cpp"
+    },
+    "C_Cpp.errorSquiggles": "enabled"
+}
